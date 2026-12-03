@@ -120,6 +120,6 @@ for geografisk information.
 ==== GeoNotes
 
 [.bibliographicaldetails]
-_GeoNotes_, {author}. Tilgængelig på: https://www.klimadatastyrelsen.dk/vores-opgaver/geodaesi/geofaglige-publikationer[https://www.klimadatastyrelsen.dk/vores-opgaver/geodaesi/geofaglige-publikationer,title=Geofaglige publikationer]
+_GeoNotes_, {author}. Tilgængelig på: https://dmikg.dk/kortlaegning/geodaesi/geofaglige-publikationer[https://dmikg.dk/kortlaegning/geodaesi/geofaglige-publikationer,title=Geofaglige publikationer]
 
-[.cite]#https://www.klimadatastyrelsen.dk/vores-opgaver/geodaesi/geofaglige-publikationer[GeoNotes-serien]# omfatter publikationer om koordinatsystemer relevant for Danmark og Grønland, f.eks. https://www.klimadatastyrelsen.dk/Media/637889927600611409/001-ETRS89-UTM.pdf[ETRS89/UTM32] og https://www.klimadatastyrelsen.dk/Media/638477285996407950/010-DVR90.pdf[DVR90].
+[.cite]#https://dmikg.dk/kortlaegning/geodaesi/geofaglige-publikationer[GeoNotes-serien]# omfatter publikationer om koordinatsystemer relevant for Danmark og Grønland, f.eks. https://www.klimadatastyrelsen.dk/Media/637889927600611409/001-ETRS89-UTM.pdf[ETRS89/UTM32] og https://www.klimadatastyrelsen.dk/Media/638477285996407950/010-DVR90.pdf[DVR90].
