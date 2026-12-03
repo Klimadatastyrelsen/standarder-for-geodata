@@ -1,11 +1,11 @@
 = Anbefalede standarder for geodata
-:author: Klimadatastyrelsen
+:author: DMI, Kort og Grunddata
 :data-uri:
 :description: Gennemgang af relevante standarder og best practices til brug for indsamling, behandling og distribution af geodata. 
 :docinfo: shared
 :doctype: article
 // from the documentation: The email attribute represents an email address or URL associated with the first author
-:email: https://www.klimadatastyrelsen.dk/
+:email: https://dmikg.dk/
 :encoding: utf-8
 :idprefix:
 :idseparator: -
@@ -22,8 +22,8 @@ include::locale/attributes-da.adoc[]
 :toc:
 :toclevels: 3
 // user-defined attributes
-:author-url: https://www.klimadatastyrelsen.dk/
-:logo-url: https://www.klimadatastyrelsen.dk/Media/638604476203153432/Klimadatastyrelsen.svg
+:author-url: https://dmikg.dk/
+:logo-url: https://datafordeler.dk/dist/images/DMIKG-logo.svg
 
 include::Forord.adoc[]
 

@@ -22,12 +22,8 @@
     <xsl:mode on-no-match="shallow-copy" />
 
     <xsl:variable
-        name="designsystemVersion"
-        select="'8'" />
-
-    <xsl:variable
         name="designsystemUrl"
-        select="'https://cdn.dataforsyningen.dk/assets/designsystem/v' || $designsystemVersion" />
+        select="'https://klimadatastyrelsen.github.io/designsystem/assets'" />
 
     <xsl:variable
         name="exitSiteIcon"
